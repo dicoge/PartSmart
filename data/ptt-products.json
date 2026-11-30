@@ -13,7 +13,7 @@
     "author": "asd40806",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1795872142.A.914.html",
     "date": "11/28",
-    "lastSeen": "2026-11-29T18:23:03.683Z"
+    "lastSeen": "2026-11-30T03:01:29.206Z"
   },
   {
     "id": "ptt-i8100-亮機卡gv-n630",
@@ -29,7 +29,7 @@
     "author": "rayko0702",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1795959786.A.466.html",
     "date": "11/29",
-    "lastSeen": "2026-11-29T18:23:03.683Z"
+    "lastSeen": "2026-11-30T03:01:29.206Z"
   },
   {
     "id": "ptt-z490-3060ti-rog-b850",
@@ -45,7 +45,23 @@
     "author": "pokl1210",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1795934618.A.FF0.html",
     "date": "11/29",
-    "lastSeen": "2026-11-29T18:23:03.683Z"
+    "lastSeen": "2026-11-30T03:01:29.206Z"
+  },
+  {
+    "id": "ptt-gtxgtx1070",
+    "name": "GTXGTX1070",
+    "brand": "其他",
+    "category": "motherboard",
+    "price": 1070,
+    "action": "徵/台中",
+    "location": "面交",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "rs6463",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1795971293.A.01B.html",
+    "date": "11/30",
+    "lastSeen": "2026-11-30T03:01:29.206Z"
   },
   {
     "id": "ptt-evga-ti-華碩rog-2070",
@@ -61,11 +77,11 @@
     "author": "whitekiss309",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1795755641.A.B9E.html",
     "date": "11/27",
-    "lastSeen": "2026-11-29T18:23:03.684Z"
+    "lastSeen": "2026-11-30T03:01:29.207Z"
   },
   {
-    "id": "ptt-金士頓-ddr8g-2133",
-    "name": "金士頓 DDR8G 2133",
+    "id": "ptt-已售出金士頓-ddr8g-2133",
+    "name": "已售出金士頓 DDR8G 2133",
     "brand": "金士頓",
     "category": "other",
     "price": 2133,
@@ -77,7 +93,7 @@
     "author": "kagimayo",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1795941653.A.B1F.html",
     "date": "11/29",
-    "lastSeen": "2026-11-29T18:23:03.683Z"
+    "lastSeen": "2026-11-30T03:01:29.206Z"
   },
   {
     "id": "ptt-asus-eva-rtx",
@@ -93,7 +109,7 @@
     "author": "ludashi",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1795923291.A.F3C.html",
     "date": "11/29",
-    "lastSeen": "2026-11-29T18:23:03.684Z"
+    "lastSeen": "2026-11-30T03:01:29.206Z"
   },
   {
     "id": "ptt-rtx",
@@ -109,7 +125,7 @@
     "author": "PeaceFul0804",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1795963829.A.23C.html",
     "date": "11/29",
-    "lastSeen": "2026-11-29T18:23:03.682Z"
+    "lastSeen": "2026-11-30T03:01:29.205Z"
   },
   {
     "id": "ptt-已徵到-12400",
@@ -125,7 +141,7 @@
     "author": "z09211290",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1795789353.A.116.html",
     "date": "11/27",
-    "lastSeen": "2026-11-29T18:23:03.684Z"
+    "lastSeen": "2026-11-30T03:01:29.207Z"
   },
   {
     "id": "ptt-amd-g-intel-i5-12500",
@@ -141,6 +157,6 @@
     "author": "touurtn",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1795949150.A.767.html",
     "date": "11/29",
-    "lastSeen": "2026-11-29T18:23:03.683Z"
+    "lastSeen": "2026-11-30T03:01:29.206Z"
   }
 ]
