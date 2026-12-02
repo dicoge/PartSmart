@@ -13,39 +13,23 @@
     "author": "nqs816",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796086384.A.F04.html",
     "date": "12/01",
-    "lastSeen": "2026-12-02T07:22:39.104Z"
+    "lastSeen": "2026-12-02T17:07:17.177Z"
   },
   {
-    "id": "ptt-gtxgtx1070",
-    "name": "GTXGTX1070",
-    "brand": "其他",
-    "category": "motherboard",
-    "price": 1070,
-    "action": "徵/台中",
-    "location": "面交",
-    "delivery": "",
-    "source": "ptt",
-    "sourceName": "PTT HardwareSale",
-    "author": "rs6463",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1795971293.A.01B.html",
-    "date": "11/30",
-    "lastSeen": "2026-12-02T07:22:39.104Z"
-  },
-  {
-    "id": "ptt-amd-r1700",
-    "name": "AMD R1700",
-    "brand": "AMD",
+    "id": "ptt-售出msi-gtx-6g-2000",
+    "name": "售出MSI gtx 6g $2000",
+    "brand": "MSI",
     "category": "other",
-    "price": 1700,
-    "action": "賣/全國",
-    "location": "寄送",
+    "price": 2000,
+    "action": "賣/台中",
+    "location": "皆可",
     "delivery": "",
     "source": "ptt",
     "sourceName": "PTT HardwareSale",
-    "author": "Sagemode",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796043880.A.8FF.html",
-    "date": "11/30",
-    "lastSeen": "2026-12-02T07:22:39.104Z"
+    "author": "zowie80270",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796229901.A.0FC.html",
+    "date": "12/03",
+    "lastSeen": "2026-12-02T17:07:17.176Z"
   },
   {
     "id": "ptt-金士頓-ddr8g-2-2400",
@@ -61,7 +45,7 @@
     "author": "sean90330",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796135332.A.01C.html",
     "date": "12/01",
-    "lastSeen": "2026-12-02T07:22:39.102Z"
+    "lastSeen": "2026-12-02T17:07:17.177Z"
   },
   {
     "id": "ptt-桌上型-ddr16g-3200",
@@ -77,7 +61,7 @@
     "author": "KaKaDer2270",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796079943.A.830.html",
     "date": "12/01",
-    "lastSeen": "2026-12-02T07:22:39.104Z"
+    "lastSeen": "2026-12-02T17:07:17.177Z"
   },
   {
     "id": "ptt-evga-ftw3-amd-r5-3600",
@@ -93,23 +77,7 @@
     "author": "JinJoy",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796156025.A.B79.html",
     "date": "12/02",
-    "lastSeen": "2026-12-02T07:22:39.103Z"
-  },
-  {
-    "id": "ptt-rtx",
-    "name": "RTX",
-    "brand": "其他",
-    "category": "gpu",
-    "price": 4070,
-    "action": "徵/桃園",
-    "location": "皆可",
-    "delivery": "",
-    "source": "ptt",
-    "sourceName": "PTT HardwareSale",
-    "author": "PeaceFul0804",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1795963829.A.23C.html",
-    "date": "11/29",
-    "lastSeen": "2026-12-02T07:22:39.104Z"
+    "lastSeen": "2026-12-02T17:07:17.177Z"
   },
   {
     "id": "ptt-i9500-i5-8500",
@@ -125,7 +93,23 @@
     "author": "minme1122",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796087548.A.95B.html",
     "date": "12/01",
-    "lastSeen": "2026-12-02T07:22:39.104Z"
+    "lastSeen": "2026-12-02T17:07:17.177Z"
+  },
+  {
+    "id": "ptt-i-11900",
+    "name": "i-11900",
+    "brand": "其他",
+    "category": "other",
+    "price": 11900,
+    "action": "徵/桃園",
+    "location": "面交",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "toro5566",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796217322.A.70C.html",
+    "date": "12/02",
+    "lastSeen": "2026-12-02T17:07:17.176Z"
   },
   {
     "id": "ptt-i14500",
@@ -141,6 +125,6 @@
     "author": "SLoveM99",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796099281.A.EAE.html",
     "date": "12/01",
-    "lastSeen": "2026-12-02T07:22:39.103Z"
+    "lastSeen": "2026-12-02T17:07:17.177Z"
   }
 ]
