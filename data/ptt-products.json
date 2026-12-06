@@ -1,5 +1,21 @@
 [
   {
+    "id": "ptt-i-7700-msi-b250-intel-ax200",
+    "name": "i-7700 MSI B250 intel Ax200",
+    "brand": "MSI",
+    "category": "motherboard",
+    "price": 200,
+    "action": "賣/台北",
+    "location": "寄送",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "p12385612",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796536866.A.892.html",
+    "date": "12/06",
+    "lastSeen": "2026-12-06T18:22:56.708Z"
+  },
+  {
     "id": "ptt-美光-ddrballistix-ddr4-320",
     "name": "美光 DDRBallistix ddr4 320",
     "brand": "美光",
@@ -13,7 +29,7 @@
     "author": "Bbean0322",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796446587.A.AD8.html",
     "date": "12/05",
-    "lastSeen": "2026-12-06T02:53:33.509Z"
+    "lastSeen": "2026-12-06T18:22:56.708Z"
   },
   {
     "id": "ptt-賣-圓剛gc",
@@ -29,7 +45,7 @@
     "author": "ven90115",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796450860.A.683.html",
     "date": "12/05",
-    "lastSeen": "2026-12-06T02:53:33.509Z"
+    "lastSeen": "2026-12-06T18:22:56.708Z"
   },
   {
     "id": "ptt-準系統-小主機-h-m600",
@@ -45,7 +61,7 @@
     "author": "SkLc",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796473626.A.315.html",
     "date": "12/05",
-    "lastSeen": "2026-12-06T02:53:33.509Z"
+    "lastSeen": "2026-12-06T18:22:56.708Z"
   },
   {
     "id": "ptt-酷碼-機械鍵盤-ck",
@@ -61,6 +77,38 @@
     "author": "iversoncccfi",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796494774.A.0E5.html",
     "date": "12/06",
-    "lastSeen": "2026-12-06T02:53:33.508Z"
+    "lastSeen": "2026-12-06T18:22:56.708Z"
+  },
+  {
+    "id": "ptt-aorus-eagle-zotac-3060",
+    "name": "AORUS /EAGLE ZOTAC 3060",
+    "brand": "其他",
+    "category": "other",
+    "price": 3060,
+    "action": "賣/雙北",
+    "location": "面交",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "rutenspy",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796562772.A.7D0.html",
+    "date": "12/06",
+    "lastSeen": "2026-12-06T18:22:56.707Z"
+  },
+  {
+    "id": "ptt-美光ballstix-g-2-ddr4-3200",
+    "name": "美光Ballstix G*2 DDr4 3200",
+    "brand": "美光",
+    "category": "other",
+    "price": 3200,
+    "action": "賣/新竹",
+    "location": "皆可",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "lsj1101",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796577554.A.986.html",
+    "date": "12/07",
+    "lastSeen": "2026-12-06T18:22:56.707Z"
   }
 ]
