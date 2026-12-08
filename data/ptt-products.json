@@ -13,7 +13,7 @@
     "author": "p12385612",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796536866.A.892.html",
     "date": "12/06",
-    "lastSeen": "2026-12-07T23:27:15.593Z"
+    "lastSeen": "2026-12-08T07:20:56.635Z"
   },
   {
     "id": "ptt-evga-sfx-gm-cst350",
@@ -29,23 +29,7 @@
     "author": "gh4589",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796648439.A.B27.html",
     "date": "12/07",
-    "lastSeen": "2026-12-07T23:27:15.592Z"
-  },
-  {
-    "id": "ptt-準系統-小主機-h-m600",
-    "name": "準系統 小主機 H M600",
-    "brand": "其他",
-    "category": "other",
-    "price": 600,
-    "action": "賣/高雄",
-    "location": "皆可",
-    "delivery": "",
-    "source": "ptt",
-    "sourceName": "PTT HardwareSale",
-    "author": "SkLc",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796473626.A.315.html",
-    "date": "12/05",
-    "lastSeen": "2026-12-07T23:27:15.593Z"
+    "lastSeen": "2026-12-08T07:20:56.634Z"
   },
   {
     "id": "ptt-酷碼-機械鍵盤-ck",
@@ -61,7 +45,7 @@
     "author": "iversoncccfi",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796494774.A.0E5.html",
     "date": "12/06",
-    "lastSeen": "2026-12-07T23:27:15.593Z"
+    "lastSeen": "2026-12-08T07:20:56.635Z"
   },
   {
     "id": "ptt-5060ti-5060白-b850-b860",
@@ -77,7 +61,7 @@
     "author": "BisWang",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796601075.A.501.html",
     "date": "12/07",
-    "lastSeen": "2026-12-07T23:27:15.593Z"
+    "lastSeen": "2026-12-08T07:20:56.634Z"
   },
   {
     "id": "ptt-aorus-eagle-zotac-3060",
@@ -93,7 +77,7 @@
     "author": "rutenspy",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796562772.A.7D0.html",
     "date": "12/06",
-    "lastSeen": "2026-12-07T23:27:15.593Z"
+    "lastSeen": "2026-12-08T07:20:56.634Z"
   },
   {
     "id": "ptt-美光ballstix-g-2-ddr4-3200",
@@ -109,6 +93,38 @@
     "author": "lsj1101",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796577554.A.986.html",
     "date": "12/07",
-    "lastSeen": "2026-12-07T23:27:15.593Z"
+    "lastSeen": "2026-12-08T07:20:56.634Z"
+  },
+  {
+    "id": "ptt-gtx-super-ti-或-rx-6600",
+    "name": "GTX Super/Ti 或 RX 6600",
+    "brand": "其他",
+    "category": "gpu",
+    "price": 6600,
+    "action": "徵/高雄",
+    "location": "面交",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "abcvvabc",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796696571.A.6A8.html",
+    "date": "12/08",
+    "lastSeen": "2026-12-08T07:20:56.633Z"
+  },
+  {
+    "id": "ptt-i-11900",
+    "name": "i-11900",
+    "brand": "其他",
+    "category": "other",
+    "price": 11900,
+    "action": "徵/全國",
+    "location": "皆可",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "toro5566",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796692222.A.892.html",
+    "date": "12/08",
+    "lastSeen": "2026-12-08T07:20:56.634Z"
   }
 ]
