@@ -13,7 +13,7 @@
     "author": "gh4589",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796648439.A.B27.html",
     "date": "12/07",
-    "lastSeen": "2026-12-08T21:38:36.027Z"
+    "lastSeen": "2026-12-09T06:16:38.444Z"
   },
   {
     "id": "ptt-amd-r9700x-b650",
@@ -29,7 +29,7 @@
     "author": "OrangeCola",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796758676.A.F16.html",
     "date": "12/09",
-    "lastSeen": "2026-12-08T21:38:36.026Z"
+    "lastSeen": "2026-12-09T06:16:38.443Z"
   },
   {
     "id": "ptt-5060ti-5060白-b850-b860",
@@ -45,7 +45,7 @@
     "author": "BisWang",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796601075.A.501.html",
     "date": "12/07",
-    "lastSeen": "2026-12-08T21:38:36.027Z"
+    "lastSeen": "2026-12-09T06:16:38.444Z"
   },
   {
     "id": "ptt-amd-r1700",
@@ -61,7 +61,7 @@
     "author": "Sagemode",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796717837.A.857.html",
     "date": "12/08",
-    "lastSeen": "2026-12-08T21:38:36.027Z"
+    "lastSeen": "2026-12-09T06:16:38.444Z"
   },
   {
     "id": "ptt-aorus-eagle-zotac-3060",
@@ -77,7 +77,23 @@
     "author": "rutenspy",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796562772.A.7D0.html",
     "date": "12/06",
-    "lastSeen": "2026-12-08T21:38:36.027Z"
+    "lastSeen": "2026-12-09T06:16:38.444Z"
+  },
+  {
+    "id": "ptt-r-5700g-獸獵者-ddr4-3200",
+    "name": "R-5700G 獸獵者 DDR4 3200",
+    "brand": "其他",
+    "category": "ram",
+    "price": 3200,
+    "action": "徵/桃園",
+    "location": "皆可",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "moneycold",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796753015.A.ABA.html",
+    "date": "12/09",
+    "lastSeen": "2026-12-09T06:16:38.443Z"
   },
   {
     "id": "ptt-美光ballstix-g-2-ddr4-3200",
@@ -93,11 +109,11 @@
     "author": "lsj1101",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796577554.A.986.html",
     "date": "12/07",
-    "lastSeen": "2026-12-08T21:38:36.027Z"
+    "lastSeen": "2026-12-09T06:16:38.444Z"
   },
   {
-    "id": "ptt-gtx-super-ti-或-rx-6600",
-    "name": "GTX Super/Ti 或 RX 6600",
+    "id": "ptt-已徵到-gtx-super-ti-或-rx-6600",
+    "name": "(已徵到)GTX Super/Ti 或 RX 6600",
     "brand": "其他",
     "category": "gpu",
     "price": 6600,
@@ -109,7 +125,7 @@
     "author": "abcvvabc",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796696571.A.6A8.html",
     "date": "12/08",
-    "lastSeen": "2026-12-08T21:38:36.027Z"
+    "lastSeen": "2026-12-09T06:16:38.443Z"
   },
   {
     "id": "ptt-i-11900",
@@ -125,6 +141,6 @@
     "author": "toro5566",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796692222.A.892.html",
     "date": "12/08",
-    "lastSeen": "2026-12-08T21:38:36.027Z"
+    "lastSeen": "2026-12-09T06:16:38.444Z"
   }
 ]
