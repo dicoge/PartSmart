@@ -1,21 +1,5 @@
 [
   {
-    "id": "ptt-evga-sfx-gm-cst350",
-    "name": "EVGA SFX GM.CST350",
-    "brand": "EVGA",
-    "category": "gpu",
-    "price": 350,
-    "action": "賣/台中",
-    "location": "自取",
-    "delivery": "",
-    "source": "ptt",
-    "sourceName": "PTT HardwareSale",
-    "author": "gh4589",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796648439.A.B27.html",
-    "date": "12/07",
-    "lastSeen": "2026-12-10T00:28:38.822Z"
-  },
-  {
     "id": "ptt-amd-r9700x-b650",
     "name": "AMD R9700X+B650",
     "brand": "AMD",
@@ -29,12 +13,12 @@
     "author": "OrangeCola",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796758676.A.F16.html",
     "date": "12/09",
-    "lastSeen": "2026-12-10T00:28:38.822Z"
+    "lastSeen": "2026-12-10T10:04:05.637Z"
   },
   {
-    "id": "ptt-美光-ssd-t-t705",
-    "name": "美光 SSD T T705",
-    "brand": "美光",
+    "id": "ptt-美-ssd-t-t705",
+    "name": "美��� SSD T T705",
+    "brand": "其他",
     "category": "ssd",
     "price": 705,
     "action": "賣/台中",
@@ -45,7 +29,23 @@
     "author": "dorakai",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796822143.A.3CE.html",
     "date": "12/09",
-    "lastSeen": "2026-12-10T00:28:38.821Z"
+    "lastSeen": "2026-12-10T10:04:05.637Z"
+  },
+  {
+    "id": "ptt-半套顯示卡1060-1070",
+    "name": "半套顯示卡1060 1070",
+    "brand": "其他",
+    "category": "gpu",
+    "price": 1070,
+    "action": "徵/台中",
+    "location": "面交",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "rs6463",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796832922.A.DBB.html",
+    "date": "12/10",
+    "lastSeen": "2026-12-10T10:04:05.637Z"
   },
   {
     "id": "ptt-amd-r1700",
@@ -61,7 +61,7 @@
     "author": "Sagemode",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796717837.A.857.html",
     "date": "12/08",
-    "lastSeen": "2026-12-10T00:28:38.822Z"
+    "lastSeen": "2026-12-10T10:04:05.638Z"
   },
   {
     "id": "ptt-r-5700g-獸獵者-ddr4-3200",
@@ -77,7 +77,7 @@
     "author": "moneycold",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796753015.A.ABA.html",
     "date": "12/09",
-    "lastSeen": "2026-12-10T00:28:38.822Z"
+    "lastSeen": "2026-12-10T10:04:05.637Z"
   },
   {
     "id": "ptt-桌上型-ddr16gx2-3600",
@@ -93,7 +93,7 @@
     "author": "iinputt",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796830147.A.126.html",
     "date": "12/09",
-    "lastSeen": "2026-12-10T00:28:38.821Z"
+    "lastSeen": "2026-12-10T10:04:05.637Z"
   },
   {
     "id": "ptt-已徵到-gtx-super-ti-或-rx-6600",
@@ -109,23 +109,7 @@
     "author": "abcvvabc",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796696571.A.6A8.html",
     "date": "12/08",
-    "lastSeen": "2026-12-10T00:28:38.822Z"
-  },
-  {
-    "id": "ptt-i-11900",
-    "name": "i-11900",
-    "brand": "其他",
-    "category": "other",
-    "price": 11900,
-    "action": "徵/全國",
-    "location": "皆可",
-    "delivery": "",
-    "source": "ptt",
-    "sourceName": "PTT HardwareSale",
-    "author": "toro5566",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796692222.A.892.html",
-    "date": "12/08",
-    "lastSeen": "2026-12-10T00:28:38.822Z"
+    "lastSeen": "2026-12-10T10:04:05.638Z"
   },
   {
     "id": "ptt-ddr16g-i5-12400-12500",
@@ -141,6 +125,6 @@
     "author": "j740113",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796794036.A.CF5.html",
     "date": "12/09",
-    "lastSeen": "2026-12-10T00:28:38.822Z"
+    "lastSeen": "2026-12-10T10:04:05.637Z"
   }
 ]
