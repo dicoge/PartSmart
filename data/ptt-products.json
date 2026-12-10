@@ -13,7 +13,7 @@
     "author": "gh4589",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796648439.A.B27.html",
     "date": "12/07",
-    "lastSeen": "2026-12-09T06:16:38.444Z"
+    "lastSeen": "2026-12-10T00:28:38.822Z"
   },
   {
     "id": "ptt-amd-r9700x-b650",
@@ -29,23 +29,23 @@
     "author": "OrangeCola",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796758676.A.F16.html",
     "date": "12/09",
-    "lastSeen": "2026-12-09T06:16:38.443Z"
+    "lastSeen": "2026-12-10T00:28:38.822Z"
   },
   {
-    "id": "ptt-5060ti-5060白-b850-b860",
-    "name": "5060ti 5060白 B850 B860",
-    "brand": "其他",
-    "category": "motherboard",
-    "price": 860,
-    "action": "賣/全國",
+    "id": "ptt-美光-ssd-t-t705",
+    "name": "美光 SSD T T705",
+    "brand": "美光",
+    "category": "ssd",
+    "price": 705,
+    "action": "賣/台中",
     "location": "皆可",
     "delivery": "",
     "source": "ptt",
     "sourceName": "PTT HardwareSale",
-    "author": "BisWang",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796601075.A.501.html",
-    "date": "12/07",
-    "lastSeen": "2026-12-09T06:16:38.444Z"
+    "author": "dorakai",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796822143.A.3CE.html",
+    "date": "12/09",
+    "lastSeen": "2026-12-10T00:28:38.821Z"
   },
   {
     "id": "ptt-amd-r1700",
@@ -61,23 +61,7 @@
     "author": "Sagemode",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796717837.A.857.html",
     "date": "12/08",
-    "lastSeen": "2026-12-09T06:16:38.444Z"
-  },
-  {
-    "id": "ptt-aorus-eagle-zotac-3060",
-    "name": "AORUS /EAGLE ZOTAC 3060",
-    "brand": "其他",
-    "category": "other",
-    "price": 3060,
-    "action": "賣/雙北",
-    "location": "面交",
-    "delivery": "",
-    "source": "ptt",
-    "sourceName": "PTT HardwareSale",
-    "author": "rutenspy",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796562772.A.7D0.html",
-    "date": "12/06",
-    "lastSeen": "2026-12-09T06:16:38.444Z"
+    "lastSeen": "2026-12-10T00:28:38.822Z"
   },
   {
     "id": "ptt-r-5700g-獸獵者-ddr4-3200",
@@ -93,23 +77,23 @@
     "author": "moneycold",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796753015.A.ABA.html",
     "date": "12/09",
-    "lastSeen": "2026-12-09T06:16:38.443Z"
+    "lastSeen": "2026-12-10T00:28:38.822Z"
   },
   {
-    "id": "ptt-美光ballstix-g-2-ddr4-3200",
-    "name": "美光Ballstix G*2 DDr4 3200",
-    "brand": "美光",
+    "id": "ptt-桌上型-ddr16gx2-3600",
+    "name": "桌上型 DDR16Gx2 3600",
+    "brand": "其他",
     "category": "other",
-    "price": 3200,
-    "action": "賣/新竹",
+    "price": 3600,
+    "action": "徵/全國",
     "location": "皆可",
     "delivery": "",
     "source": "ptt",
     "sourceName": "PTT HardwareSale",
-    "author": "lsj1101",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796577554.A.986.html",
-    "date": "12/07",
-    "lastSeen": "2026-12-09T06:16:38.444Z"
+    "author": "iinputt",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796830147.A.126.html",
+    "date": "12/09",
+    "lastSeen": "2026-12-10T00:28:38.821Z"
   },
   {
     "id": "ptt-已徵到-gtx-super-ti-或-rx-6600",
@@ -125,7 +109,7 @@
     "author": "abcvvabc",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796696571.A.6A8.html",
     "date": "12/08",
-    "lastSeen": "2026-12-09T06:16:38.443Z"
+    "lastSeen": "2026-12-10T00:28:38.822Z"
   },
   {
     "id": "ptt-i-11900",
@@ -141,6 +125,22 @@
     "author": "toro5566",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796692222.A.892.html",
     "date": "12/08",
-    "lastSeen": "2026-12-09T06:16:38.444Z"
+    "lastSeen": "2026-12-10T00:28:38.822Z"
+  },
+  {
+    "id": "ptt-ddr16g-i5-12400-12500",
+    "name": "DDR16G/i5-12400/12500",
+    "brand": "其他",
+    "category": "cpu",
+    "price": 12500,
+    "action": "徵/台北",
+    "location": "皆可",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "j740113",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796794036.A.CF5.html",
+    "date": "12/09",
+    "lastSeen": "2026-12-10T00:28:38.822Z"
   }
 ]
