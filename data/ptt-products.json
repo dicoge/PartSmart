@@ -13,7 +13,23 @@
     "author": "host0987",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797003681.A.DB2.html",
     "date": "12/11",
-    "lastSeen": "2026-12-12T10:02:14.362Z"
+    "lastSeen": "2026-12-12T22:03:26.529Z"
+  },
+  {
+    "id": "ptt-已徵到-筆電-g-ddr4-2400或-266",
+    "name": "已徵到 筆電 G DDR4 2400或 266",
+    "brand": "其他",
+    "category": "ram",
+    "price": 266,
+    "action": "徵/全國",
+    "location": "皆可",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "asdf1041",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797081521.A.884.html",
+    "date": "12/12",
+    "lastSeen": "2026-12-12T22:03:26.528Z"
   },
   {
     "id": "ptt-美光ddr2666-8g-2-gtx950",
@@ -29,23 +45,23 @@
     "author": "great26",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797010006.A.136.html",
     "date": "12/12",
-    "lastSeen": "2026-12-12T10:02:14.362Z"
+    "lastSeen": "2026-12-12T22:03:26.529Z"
   },
   {
-    "id": "ptt-半套顯示卡1060-1070",
-    "name": "半套顯示卡1060 1070",
-    "brand": "其他",
-    "category": "gpu",
-    "price": 1070,
-    "action": "徵/台中",
-    "location": "面交",
+    "id": "ptt-g-msi-1080",
+    "name": "G MSI 1080",
+    "brand": "MSI",
+    "category": "other",
+    "price": 1080,
+    "action": "賣/全國",
+    "location": "皆可",
     "delivery": "",
     "source": "ptt",
     "sourceName": "PTT HardwareSale",
-    "author": "rs6463",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796832922.A.DBB.html",
-    "date": "12/10",
-    "lastSeen": "2026-12-12T10:02:14.363Z"
+    "author": "ru19",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797089941.A.054.html",
+    "date": "12/12",
+    "lastSeen": "2026-12-12T22:03:26.529Z"
   },
   {
     "id": "ptt-大廠-ddr16g-3200-3600",
@@ -61,23 +77,7 @@
     "author": "GN01244735",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796994881.A.6CC.html",
     "date": "12/11",
-    "lastSeen": "2026-12-12T10:02:14.363Z"
-  },
-  {
-    "id": "ptt-桌上型-ddr16gx2-3600",
-    "name": "桌上型 DDR16Gx2 3600",
-    "brand": "其他",
-    "category": "other",
-    "price": 3600,
-    "action": "徵/全國",
-    "location": "皆可",
-    "delivery": "",
-    "source": "ptt",
-    "sourceName": "PTT HardwareSale",
-    "author": "iinputt",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796830147.A.126.html",
-    "date": "12/09",
-    "lastSeen": "2026-12-12T10:02:14.363Z"
+    "lastSeen": "2026-12-12T22:03:26.529Z"
   },
   {
     "id": "ptt-rtx",
@@ -93,6 +93,6 @@
     "author": "a3456727",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796988948.A.6C6.html",
     "date": "12/11",
-    "lastSeen": "2026-12-12T10:02:14.362Z"
+    "lastSeen": "2026-12-12T22:03:26.529Z"
   }
 ]
