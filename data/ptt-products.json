@@ -1,21 +1,5 @@
 [
   {
-    "id": "ptt-i-2400-h67-16g-ddr3-r7-240",
-    "name": "i-2400/H67/16G DDR3/R7-240",
-    "brand": "其他",
-    "category": "cpu",
-    "price": 240,
-    "action": "賣/新竹",
-    "location": "皆可",
-    "delivery": "",
-    "source": "ptt",
-    "sourceName": "PTT HardwareSale",
-    "author": "host0987",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797003681.A.DB2.html",
-    "date": "12/11",
-    "lastSeen": "2026-12-13T10:02:08.063Z"
-  },
-  {
     "id": "ptt-已徵到-筆電-g-ddr4-2400或-266",
     "name": "已徵到 筆電 G DDR4 2400或 266",
     "brand": "其他",
@@ -29,23 +13,23 @@
     "author": "asdf1041",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797081521.A.884.html",
     "date": "12/12",
-    "lastSeen": "2026-12-13T10:02:08.062Z"
+    "lastSeen": "2026-12-13T22:03:19.668Z"
   },
   {
-    "id": "ptt-美光ddr2666-8g-2-gtx950",
-    "name": "美光ddr2666 8g*2 gtx950",
-    "brand": "美光",
+    "id": "ptt-tp-link-archer-mr",
+    "name": "TP-LINK Archer MR",
+    "brand": "其他",
     "category": "other",
-    "price": 950,
-    "action": "賣/台南",
+    "price": 400,
+    "action": "賣/新竹",
     "location": "面交",
     "delivery": "",
     "source": "ptt",
     "sourceName": "PTT HardwareSale",
-    "author": "great26",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797010006.A.136.html",
-    "date": "12/12",
-    "lastSeen": "2026-12-13T10:02:08.064Z"
+    "author": "TmeP",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797160644.A.D14.html",
+    "date": "12/13",
+    "lastSeen": "2026-12-13T22:03:19.668Z"
   },
   {
     "id": "ptt-g-msi-1080",
@@ -61,38 +45,54 @@
     "author": "ru19",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797089941.A.054.html",
     "date": "12/12",
-    "lastSeen": "2026-12-13T10:02:08.063Z"
+    "lastSeen": "2026-12-13T22:03:19.668Z"
   },
   {
-    "id": "ptt-大廠-ddr16g-3200-3600",
-    "name": "大廠 DDR16g 3200 3600",
+    "id": "ptt-cpu-i-3770",
+    "name": "CPU I-3770",
     "brand": "其他",
-    "category": "other",
-    "price": 3600,
-    "action": "徵/雙北",
+    "category": "cpu",
+    "price": 3770,
+    "action": "徵/全國",
     "location": "皆可",
     "delivery": "",
     "source": "ptt",
     "sourceName": "PTT HardwareSale",
-    "author": "GN01244735",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796994881.A.6CC.html",
-    "date": "12/11",
-    "lastSeen": "2026-12-13T10:02:08.063Z"
+    "author": "is520530",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797176683.A.6F8.html",
+    "date": "12/13",
+    "lastSeen": "2026-12-13T22:03:19.668Z"
   },
   {
-    "id": "ptt-rtx",
-    "name": "Rtx",
+    "id": "ptt-t-ssd-2t-hdd-amd-w5500",
+    "name": "T SSD/2T HDD/AMD W5500",
+    "brand": "AMD",
+    "category": "ssd",
+    "price": 5500,
+    "action": "賣/新竹",
+    "location": "皆可",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "shikoku",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797178615.A.BCE.html",
+    "date": "12/14",
+    "lastSeen": "2026-12-13T22:03:19.668Z"
+  },
+  {
+    "id": "ptt-十銓-t-force-vulcan-ddr-6000",
+    "name": "十銓 T-FORCE VULCAN DDR-6000",
     "brand": "其他",
     "category": "other",
-    "price": 4070,
-    "action": "徵/全國",
+    "price": 6000,
+    "action": "賣/雙北",
     "location": "面交",
     "delivery": "",
     "source": "ptt",
     "sourceName": "PTT HardwareSale",
-    "author": "a3456727",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1796988948.A.6C6.html",
-    "date": "12/11",
-    "lastSeen": "2026-12-13T10:02:08.063Z"
+    "author": "willie5213",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797167941.A.21B.html",
+    "date": "12/13",
+    "lastSeen": "2026-12-13T22:03:19.667Z"
   }
 ]
