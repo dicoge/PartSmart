@@ -1,19 +1,19 @@
 [
   {
-    "id": "ptt-已徵到-筆電-g-ddr4-2400或-266",
-    "name": "已徵到 筆電 G DDR4 2400或 266",
-    "brand": "其他",
-    "category": "ram",
-    "price": 266,
-    "action": "徵/全國",
+    "id": "ptt-華碩ti-16g-閃麟l400",
+    "name": "華碩ti 16g、閃麟L400",
+    "brand": "華碩",
+    "category": "other",
+    "price": 400,
+    "action": "賣/全國",
     "location": "皆可",
     "delivery": "",
     "source": "ptt",
     "sourceName": "PTT HardwareSale",
-    "author": "asdf1041",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797081521.A.884.html",
-    "date": "12/12",
-    "lastSeen": "2026-12-14T10:03:17.877Z"
+    "author": "cheeeeen",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797258205.A.25F.html",
+    "date": "12/14",
+    "lastSeen": "2026-12-14T22:03:35.671Z"
   },
   {
     "id": "ptt-tp-link-archer-mr",
@@ -29,7 +29,7 @@
     "author": "TmeP",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797160644.A.D14.html",
     "date": "12/13",
-    "lastSeen": "2026-12-14T10:03:17.877Z"
+    "lastSeen": "2026-12-14T22:03:35.672Z"
   },
   {
     "id": "ptt-5060ti-9060xt-b850m-b860",
@@ -45,23 +45,7 @@
     "author": "BisWang",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797212556.A.8A9.html",
     "date": "12/14",
-    "lastSeen": "2026-12-14T10:03:17.876Z"
-  },
-  {
-    "id": "ptt-g-msi-1080",
-    "name": "G MSI 1080",
-    "brand": "MSI",
-    "category": "other",
-    "price": 1080,
-    "action": "賣/全國",
-    "location": "皆可",
-    "delivery": "",
-    "source": "ptt",
-    "sourceName": "PTT HardwareSale",
-    "author": "ru19",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797089941.A.054.html",
-    "date": "12/12",
-    "lastSeen": "2026-12-14T10:03:17.877Z"
+    "lastSeen": "2026-12-14T22:03:35.672Z"
   },
   {
     "id": "ptt-asus-eva-rtx",
@@ -77,7 +61,7 @@
     "author": "ludashi",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797206481.A.ED4.html",
     "date": "12/14",
-    "lastSeen": "2026-12-14T10:03:17.875Z"
+    "lastSeen": "2026-12-14T22:03:35.671Z"
   },
   {
     "id": "ptt-cpu-i-3770",
@@ -93,7 +77,7 @@
     "author": "is520530",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797176683.A.6F8.html",
     "date": "12/13",
-    "lastSeen": "2026-12-14T10:03:17.876Z"
+    "lastSeen": "2026-12-14T22:03:35.672Z"
   },
   {
     "id": "ptt-t-ssd-2t-hdd-amd-w5500",
@@ -109,7 +93,7 @@
     "author": "shikoku",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797178615.A.BCE.html",
     "date": "12/14",
-    "lastSeen": "2026-12-14T10:03:17.877Z"
+    "lastSeen": "2026-12-14T22:03:35.672Z"
   },
   {
     "id": "ptt-十銓-t-force-vulcan-ddr-6000",
@@ -125,7 +109,7 @@
     "author": "willie5213",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797167941.A.21B.html",
     "date": "12/13",
-    "lastSeen": "2026-12-14T10:03:17.876Z"
+    "lastSeen": "2026-12-14T22:03:35.672Z"
   },
   {
     "id": "ptt-i11400",
@@ -141,6 +125,6 @@
     "author": "a655088",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797212223.A.F70.html",
     "date": "12/14",
-    "lastSeen": "2026-12-14T10:03:17.876Z"
+    "lastSeen": "2026-12-14T22:03:35.672Z"
   }
 ]
