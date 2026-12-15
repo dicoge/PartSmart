@@ -13,23 +13,7 @@
     "author": "cheeeeen",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797258205.A.25F.html",
     "date": "12/14",
-    "lastSeen": "2026-12-14T22:03:35.671Z"
-  },
-  {
-    "id": "ptt-tp-link-archer-mr",
-    "name": "TP-LINK Archer MR",
-    "brand": "其他",
-    "category": "other",
-    "price": 400,
-    "action": "賣/新竹",
-    "location": "面交",
-    "delivery": "",
-    "source": "ptt",
-    "sourceName": "PTT HardwareSale",
-    "author": "TmeP",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797160644.A.D14.html",
-    "date": "12/13",
-    "lastSeen": "2026-12-14T22:03:35.672Z"
+    "lastSeen": "2026-12-15T10:02:59.866Z"
   },
   {
     "id": "ptt-5060ti-9060xt-b850m-b860",
@@ -45,7 +29,23 @@
     "author": "BisWang",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797212556.A.8A9.html",
     "date": "12/14",
-    "lastSeen": "2026-12-14T22:03:35.672Z"
+    "lastSeen": "2026-12-15T10:02:59.866Z"
+  },
+  {
+    "id": "ptt-創始版-evga-3060",
+    "name": "創始版, EVGA 3060",
+    "brand": "EVGA",
+    "category": "gpu",
+    "price": 3060,
+    "action": "賣/多區",
+    "location": "面交",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "Curapikt",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797323890.A.7E3.html",
+    "date": "12/15",
+    "lastSeen": "2026-12-15T10:02:59.865Z"
   },
   {
     "id": "ptt-asus-eva-rtx",
@@ -61,7 +61,7 @@
     "author": "ludashi",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797206481.A.ED4.html",
     "date": "12/14",
-    "lastSeen": "2026-12-14T22:03:35.671Z"
+    "lastSeen": "2026-12-15T10:02:59.866Z"
   },
   {
     "id": "ptt-cpu-i-3770",
@@ -77,7 +77,23 @@
     "author": "is520530",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797176683.A.6F8.html",
     "date": "12/13",
-    "lastSeen": "2026-12-14T22:03:35.672Z"
+    "lastSeen": "2026-12-15T10:02:59.866Z"
+  },
+  {
+    "id": "ptt-桌機記憶體-繪圖卡w-m4000",
+    "name": "桌機記憶體.繪圖卡W.M4000",
+    "brand": "其他",
+    "category": "ram",
+    "price": 4000,
+    "action": "賣/新竹",
+    "location": "皆可",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "mos2539",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797299064.A.817.html",
+    "date": "12/15",
+    "lastSeen": "2026-12-15T10:02:59.865Z"
   },
   {
     "id": "ptt-t-ssd-2t-hdd-amd-w5500",
@@ -93,7 +109,7 @@
     "author": "shikoku",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797178615.A.BCE.html",
     "date": "12/14",
-    "lastSeen": "2026-12-14T22:03:35.672Z"
+    "lastSeen": "2026-12-15T10:02:59.866Z"
   },
   {
     "id": "ptt-十銓-t-force-vulcan-ddr-6000",
@@ -109,14 +125,14 @@
     "author": "willie5213",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797167941.A.21B.html",
     "date": "12/13",
-    "lastSeen": "2026-12-14T22:03:35.672Z"
+    "lastSeen": "2026-12-15T10:02:59.866Z"
   },
   {
-    "id": "ptt-i11400",
-    "name": "I11400",
+    "id": "ptt-i11400-i7-11700",
+    "name": "I11400 ,i7 11700",
     "brand": "其他",
     "category": "other",
-    "price": 11400,
+    "price": 11700,
     "action": "徵/雙北",
     "location": "皆可",
     "delivery": "",
@@ -125,6 +141,6 @@
     "author": "a655088",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797212223.A.F70.html",
     "date": "12/14",
-    "lastSeen": "2026-12-14T22:03:35.672Z"
+    "lastSeen": "2026-12-15T10:02:59.866Z"
   }
 ]
