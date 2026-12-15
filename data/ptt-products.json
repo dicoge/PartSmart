@@ -1,7 +1,7 @@
 [
   {
-    "id": "ptt-華碩ti-16g-閃麟l400",
-    "name": "華碩ti 16g、閃麟L400",
+    "id": "ptt-售出-華碩ti-16g-閃麟l400",
+    "name": "售出 華碩ti 16g、閃麟L400",
     "brand": "華碩",
     "category": "other",
     "price": 400,
@@ -13,7 +13,23 @@
     "author": "cheeeeen",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797258205.A.25F.html",
     "date": "12/14",
-    "lastSeen": "2026-12-15T10:02:59.866Z"
+    "lastSeen": "2026-12-15T22:03:34.047Z"
+  },
+  {
+    "id": "ptt-tb-ssd-seagate-firecuda-530",
+    "name": "TB SSD Seagate FireCuda 530",
+    "brand": "Seagate",
+    "category": "motherboard",
+    "price": 530,
+    "action": "賣/雙北",
+    "location": "皆可",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "NTFY",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797336691.A.468.html",
+    "date": "12/15",
+    "lastSeen": "2026-12-15T22:03:34.046Z"
   },
   {
     "id": "ptt-5060ti-9060xt-b850m-b860",
@@ -29,7 +45,7 @@
     "author": "BisWang",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797212556.A.8A9.html",
     "date": "12/14",
-    "lastSeen": "2026-12-15T10:02:59.866Z"
+    "lastSeen": "2026-12-15T22:03:34.047Z"
   },
   {
     "id": "ptt-創始版-evga-3060",
@@ -45,7 +61,7 @@
     "author": "Curapikt",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797323890.A.7E3.html",
     "date": "12/15",
-    "lastSeen": "2026-12-15T10:02:59.865Z"
+    "lastSeen": "2026-12-15T22:03:34.046Z"
   },
   {
     "id": "ptt-asus-eva-rtx",
@@ -61,23 +77,23 @@
     "author": "ludashi",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797206481.A.ED4.html",
     "date": "12/14",
-    "lastSeen": "2026-12-15T10:02:59.866Z"
+    "lastSeen": "2026-12-15T22:03:34.047Z"
   },
   {
-    "id": "ptt-cpu-i-3770",
-    "name": "CPU I-3770",
-    "brand": "其他",
-    "category": "cpu",
-    "price": 3770,
-    "action": "徵/全國",
+    "id": "ptt-筆電ram-三星g-ddr4-3200",
+    "name": "筆電RAM 三星G DDR4 3200",
+    "brand": "三星",
+    "category": "motherboard",
+    "price": 3200,
+    "action": "賣/全國",
     "location": "皆可",
     "delivery": "",
     "source": "ptt",
     "sourceName": "PTT HardwareSale",
-    "author": "is520530",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797176683.A.6F8.html",
-    "date": "12/13",
-    "lastSeen": "2026-12-15T10:02:59.866Z"
+    "author": "asdf1041",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797363356.A.915.html",
+    "date": "12/16",
+    "lastSeen": "2026-12-15T22:03:34.045Z"
   },
   {
     "id": "ptt-桌機記憶體-繪圖卡w-m4000",
@@ -93,39 +109,7 @@
     "author": "mos2539",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797299064.A.817.html",
     "date": "12/15",
-    "lastSeen": "2026-12-15T10:02:59.865Z"
-  },
-  {
-    "id": "ptt-t-ssd-2t-hdd-amd-w5500",
-    "name": "T SSD/2T HDD/AMD W5500",
-    "brand": "AMD",
-    "category": "ssd",
-    "price": 5500,
-    "action": "賣/新竹",
-    "location": "皆可",
-    "delivery": "",
-    "source": "ptt",
-    "sourceName": "PTT HardwareSale",
-    "author": "shikoku",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797178615.A.BCE.html",
-    "date": "12/14",
-    "lastSeen": "2026-12-15T10:02:59.866Z"
-  },
-  {
-    "id": "ptt-十銓-t-force-vulcan-ddr-6000",
-    "name": "十銓 T-FORCE VULCAN DDR-6000",
-    "brand": "其他",
-    "category": "other",
-    "price": 6000,
-    "action": "賣/雙北",
-    "location": "面交",
-    "delivery": "",
-    "source": "ptt",
-    "sourceName": "PTT HardwareSale",
-    "author": "willie5213",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797167941.A.21B.html",
-    "date": "12/13",
-    "lastSeen": "2026-12-15T10:02:59.866Z"
+    "lastSeen": "2026-12-15T22:03:34.046Z"
   },
   {
     "id": "ptt-i11400-i7-11700",
@@ -141,6 +125,6 @@
     "author": "a655088",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797212223.A.F70.html",
     "date": "12/14",
-    "lastSeen": "2026-12-15T10:02:59.866Z"
+    "lastSeen": "2026-12-15T22:03:34.047Z"
   }
 ]
