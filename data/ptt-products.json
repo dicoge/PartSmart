@@ -1,21 +1,5 @@
 [
   {
-    "id": "ptt-售出-華碩ti-16g-閃麟l400",
-    "name": "售出 華碩ti 16g、閃麟L400",
-    "brand": "華碩",
-    "category": "other",
-    "price": 400,
-    "action": "賣/全國",
-    "location": "皆可",
-    "delivery": "",
-    "source": "ptt",
-    "sourceName": "PTT HardwareSale",
-    "author": "cheeeeen",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797258205.A.25F.html",
-    "date": "12/14",
-    "lastSeen": "2026-12-17T10:02:04.058Z"
-  },
-  {
     "id": "ptt-tb-ssd-seagate-firecuda-530",
     "name": "TB SSD Seagate FireCuda 530",
     "brand": "Seagate",
@@ -29,7 +13,23 @@
     "author": "NTFY",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797336691.A.468.html",
     "date": "12/15",
-    "lastSeen": "2026-12-17T10:02:04.058Z"
+    "lastSeen": "2026-12-17T22:02:31.113Z"
+  },
+  {
+    "id": "ptt-gtxgtx1070",
+    "name": "GTXGTX1070",
+    "brand": "其他",
+    "category": "motherboard",
+    "price": 1070,
+    "action": "徵/台中",
+    "location": "面交",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "rs6463",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797511196.A.E26.html",
+    "date": "12/17",
+    "lastSeen": "2026-12-17T22:02:31.112Z"
   },
   {
     "id": "ptt-k半套-rog-rtx2080",
@@ -45,7 +45,7 @@
     "author": "f805201",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797429799.A.216.html",
     "date": "12/16",
-    "lastSeen": "2026-12-17T10:02:04.057Z"
+    "lastSeen": "2026-12-17T22:02:31.113Z"
   },
   {
     "id": "ptt-暫售-筆電ram-三星g-ddr4-3200",
@@ -61,7 +61,7 @@
     "author": "asdf1041",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797363356.A.915.html",
     "date": "12/16",
-    "lastSeen": "2026-12-17T10:02:04.057Z"
+    "lastSeen": "2026-12-17T22:02:31.113Z"
   },
   {
     "id": "ptt-桌機記憶體-繪圖卡w-m4000",
@@ -77,7 +77,7 @@
     "author": "mos2539",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797299064.A.817.html",
     "date": "12/15",
-    "lastSeen": "2026-12-17T10:02:04.058Z"
+    "lastSeen": "2026-12-17T22:02:31.113Z"
   },
   {
     "id": "ptt-rtx",
@@ -93,7 +93,7 @@
     "author": "PeaceFul0804",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797469810.A.5BB.html",
     "date": "12/17",
-    "lastSeen": "2026-12-17T10:02:04.057Z"
+    "lastSeen": "2026-12-17T22:02:31.113Z"
   },
   {
     "id": "ptt-技嘉-hm-s2h-2-0-g5400",
@@ -109,6 +109,6 @@
     "author": "Steinway",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797486081.A.77B.html",
     "date": "12/17",
-    "lastSeen": "2026-12-17T10:02:04.057Z"
+    "lastSeen": "2026-12-17T22:02:31.113Z"
   }
 ]
