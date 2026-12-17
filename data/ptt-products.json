@@ -13,7 +13,7 @@
     "author": "cheeeeen",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797258205.A.25F.html",
     "date": "12/14",
-    "lastSeen": "2026-12-16T22:02:51.980Z"
+    "lastSeen": "2026-12-17T10:02:04.058Z"
   },
   {
     "id": "ptt-tb-ssd-seagate-firecuda-530",
@@ -29,7 +29,7 @@
     "author": "NTFY",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797336691.A.468.html",
     "date": "12/15",
-    "lastSeen": "2026-12-16T22:02:51.980Z"
+    "lastSeen": "2026-12-17T10:02:04.058Z"
   },
   {
     "id": "ptt-k半套-rog-rtx2080",
@@ -45,23 +45,7 @@
     "author": "f805201",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797429799.A.216.html",
     "date": "12/16",
-    "lastSeen": "2026-12-16T22:02:51.979Z"
-  },
-  {
-    "id": "ptt-創始版-evga-3060",
-    "name": "創始版, EVGA 3060",
-    "brand": "EVGA",
-    "category": "gpu",
-    "price": 3060,
-    "action": "賣/多區",
-    "location": "面交",
-    "delivery": "",
-    "source": "ptt",
-    "sourceName": "PTT HardwareSale",
-    "author": "Curapikt",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797323890.A.7E3.html",
-    "date": "12/15",
-    "lastSeen": "2026-12-16T22:02:51.980Z"
+    "lastSeen": "2026-12-17T10:02:04.057Z"
   },
   {
     "id": "ptt-暫售-筆電ram-三星g-ddr4-3200",
@@ -77,7 +61,7 @@
     "author": "asdf1041",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797363356.A.915.html",
     "date": "12/16",
-    "lastSeen": "2026-12-16T22:02:51.979Z"
+    "lastSeen": "2026-12-17T10:02:04.057Z"
   },
   {
     "id": "ptt-桌機記憶體-繪圖卡w-m4000",
@@ -93,6 +77,38 @@
     "author": "mos2539",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797299064.A.817.html",
     "date": "12/15",
-    "lastSeen": "2026-12-16T22:02:51.980Z"
+    "lastSeen": "2026-12-17T10:02:04.058Z"
+  },
+  {
+    "id": "ptt-rtx",
+    "name": "RTX",
+    "brand": "其他",
+    "category": "gpu",
+    "price": 4070,
+    "action": "徵/桃園",
+    "location": "皆可",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "PeaceFul0804",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797469810.A.5BB.html",
+    "date": "12/17",
+    "lastSeen": "2026-12-17T10:02:04.057Z"
+  },
+  {
+    "id": "ptt-技嘉-hm-s2h-2-0-g5400",
+    "name": "技嘉 hm-s2h 2.0 + G5400",
+    "brand": "技嘉",
+    "category": "other",
+    "price": 5400,
+    "action": "賣/全國",
+    "location": "寄送",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "Steinway",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797486081.A.77B.html",
+    "date": "12/17",
+    "lastSeen": "2026-12-17T10:02:04.057Z"
   }
 ]
