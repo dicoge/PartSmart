@@ -13,7 +13,7 @@
     "author": "Deep",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797776908.A.0AA.html",
     "date": "12/20",
-    "lastSeen": "2026-12-20T22:05:59.583Z"
+    "lastSeen": "2026-12-21T10:02:40.666Z"
   },
   {
     "id": "ptt-intel-i-12500-ax210",
@@ -29,7 +29,7 @@
     "author": "bust222",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797749154.A.504.html",
     "date": "12/20",
-    "lastSeen": "2026-12-20T22:05:59.584Z"
+    "lastSeen": "2026-12-21T10:02:40.667Z"
   },
   {
     "id": "ptt-準系統-小主機-h-m600",
@@ -45,7 +45,23 @@
     "author": "SkLc",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797740249.A.E7E.html",
     "date": "12/20",
-    "lastSeen": "2026-12-20T22:05:59.584Z"
+    "lastSeen": "2026-12-21T10:02:40.667Z"
+  },
+  {
+    "id": "ptt-g-msi-1080",
+    "name": "G MSI 1080",
+    "brand": "MSI",
+    "category": "other",
+    "price": 1080,
+    "action": "賣/全國",
+    "location": "皆可",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "ru19",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797825257.A.08B.html",
+    "date": "12/21",
+    "lastSeen": "2026-12-21T10:02:40.666Z"
   },
   {
     "id": "ptt-arous-rog-1080",
@@ -61,7 +77,7 @@
     "author": "semaj909097",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797758876.A.979.html",
     "date": "12/20",
-    "lastSeen": "2026-12-20T22:05:59.583Z"
+    "lastSeen": "2026-12-21T10:02:40.666Z"
   },
   {
     "id": "ptt-r3900-3900x-rtx2060",
@@ -77,23 +93,7 @@
     "author": "azons",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797690914.A.9D4.html",
     "date": "12/19",
-    "lastSeen": "2026-12-20T22:05:59.583Z"
-  },
-  {
-    "id": "ptt-rtx",
-    "name": "RTX",
-    "brand": "其他",
-    "category": "gpu",
-    "price": 2060,
-    "action": "徵/全國",
-    "location": "超取",
-    "delivery": "",
-    "source": "ptt",
-    "sourceName": "PTT HardwareSale",
-    "author": "wildfisher",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797602004.A.535.html",
-    "date": "12/18",
-    "lastSeen": "2026-12-20T22:05:59.584Z"
+    "lastSeen": "2026-12-21T10:02:40.667Z"
   },
   {
     "id": "ptt-msi-rtx",
@@ -109,23 +109,23 @@
     "author": "Roy98081",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797756805.A.966.html",
     "date": "12/20",
-    "lastSeen": "2026-12-20T22:05:59.583Z"
+    "lastSeen": "2026-12-21T10:02:40.666Z"
   },
   {
-    "id": "ptt-adata-ddr16g-3200",
-    "name": "ADATA DDR16G 3200",
-    "brand": "其他",
-    "category": "other",
-    "price": 3200,
-    "action": "賣/桃園",
+    "id": "ptt-amd-r5700x-rtx-4060",
+    "name": "AMD R5700X、RTX 4060",
+    "brand": "AMD",
+    "category": "gpu",
+    "price": 4060,
+    "action": "徵/台北",
     "location": "皆可",
     "delivery": "",
     "source": "ptt",
     "sourceName": "PTT HardwareSale",
-    "author": "kimula01",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797581001.A.C74.html",
-    "date": "12/18",
-    "lastSeen": "2026-12-20T22:05:59.584Z"
+    "author": "vin555",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797821557.A.D3C.html",
+    "date": "12/21",
+    "lastSeen": "2026-12-21T10:02:40.666Z"
   },
   {
     "id": "ptt-ddr-3600-64g-r5-5600",
@@ -141,7 +141,7 @@
     "author": "sken520",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797640142.A.C6C.html",
     "date": "12/19",
-    "lastSeen": "2026-12-20T22:05:59.584Z"
+    "lastSeen": "2026-12-21T10:02:40.667Z"
   },
   {
     "id": "ptt-tp-link-be-be6500",
@@ -157,7 +157,7 @@
     "author": "galeolow",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797669225.A.C2B.html",
     "date": "12/19",
-    "lastSeen": "2026-12-20T22:05:59.584Z"
+    "lastSeen": "2026-12-21T10:02:40.667Z"
   },
   {
     "id": "ptt-amd-ryzen-7600",
@@ -173,7 +173,23 @@
     "author": "j740113",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797744474.A.C39.html",
     "date": "12/20",
-    "lastSeen": "2026-12-20T22:05:59.584Z"
+    "lastSeen": "2026-12-21T10:02:40.667Z"
+  },
+  {
+    "id": "ptt-ti-16gb-2tb-ssd-7700",
+    "name": "ti 16GB/2TB SSD/7700",
+    "brand": "其他",
+    "category": "motherboard",
+    "price": 7700,
+    "action": "賣/台中",
+    "location": "皆可",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "fbifxxkma",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797838033.A.3AE.html",
+    "date": "12/21",
+    "lastSeen": "2026-12-21T10:02:40.666Z"
   },
   {
     "id": "ptt-i-h170-x299-nh-u12a-i5-8400",
@@ -189,39 +205,7 @@
     "author": "a1379",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797649248.A.F49.html",
     "date": "12/19",
-    "lastSeen": "2026-12-20T22:05:59.584Z"
-  },
-  {
-    "id": "ptt-i12100-或-i5-12400",
-    "name": "i12100 或 i5 12400",
-    "brand": "其他",
-    "category": "other",
-    "price": 12400,
-    "action": "徵/雙北",
-    "location": "皆可",
-    "delivery": "",
-    "source": "ptt",
-    "sourceName": "PTT HardwareSale",
-    "author": "t1r2e3x4",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797589774.A.333.html",
-    "date": "12/18",
-    "lastSeen": "2026-12-20T22:05:59.584Z"
-  },
-  {
-    "id": "ptt-bm-b760m-d4主板-i5-12400",
-    "name": "BM/B760M D4主板/i5 12400",
-    "brand": "其他",
-    "category": "motherboard",
-    "price": 12400,
-    "action": "徵/台北",
-    "location": "皆可",
-    "delivery": "",
-    "source": "ptt",
-    "sourceName": "PTT HardwareSale",
-    "author": "bestaa",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797592815.A.273.html",
-    "date": "12/18",
-    "lastSeen": "2026-12-20T22:05:59.584Z"
+    "lastSeen": "2026-12-21T10:02:40.667Z"
   },
   {
     "id": "ptt-i-12500",
@@ -237,6 +221,6 @@
     "author": "j740113",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797781813.A.3EC.html",
     "date": "12/20",
-    "lastSeen": "2026-12-20T22:05:59.583Z"
+    "lastSeen": "2026-12-21T10:02:40.667Z"
   }
 ]
