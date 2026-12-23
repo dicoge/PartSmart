@@ -13,39 +13,7 @@
     "author": "Deep",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797776908.A.0AA.html",
     "date": "12/20",
-    "lastSeen": "2026-12-22T22:03:09.053Z"
-  },
-  {
-    "id": "ptt-intel-i-12500-ax210",
-    "name": "Intel i-12500 / AX210",
-    "brand": "Intel",
-    "category": "motherboard",
-    "price": 210,
-    "action": "賣/中壢",
-    "location": "皆可",
-    "delivery": "",
-    "source": "ptt",
-    "sourceName": "PTT HardwareSale",
-    "author": "bust222",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797749154.A.504.html",
-    "date": "12/20",
-    "lastSeen": "2026-12-22T22:03:09.053Z"
-  },
-  {
-    "id": "ptt-準系統-小主機-h-m600",
-    "name": "準系統 小主機 H M600",
-    "brand": "其他",
-    "category": "other",
-    "price": 600,
-    "action": "賣/高雄",
-    "location": "皆可",
-    "delivery": "",
-    "source": "ptt",
-    "sourceName": "PTT HardwareSale",
-    "author": "SkLc",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797740249.A.E7E.html",
-    "date": "12/20",
-    "lastSeen": "2026-12-22T22:03:09.053Z"
+    "lastSeen": "2026-12-23T10:02:37.274Z"
   },
   {
     "id": "ptt-g-msi-1080",
@@ -61,7 +29,7 @@
     "author": "ru19",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797825257.A.08B.html",
     "date": "12/21",
-    "lastSeen": "2026-12-22T22:03:09.052Z"
+    "lastSeen": "2026-12-23T10:02:37.274Z"
   },
   {
     "id": "ptt-arous-rog-1080",
@@ -77,23 +45,39 @@
     "author": "semaj909097",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797758876.A.979.html",
     "date": "12/20",
-    "lastSeen": "2026-12-22T22:03:09.053Z"
+    "lastSeen": "2026-12-23T10:02:37.274Z"
   },
   {
-    "id": "ptt-r3900-3900x-rtx2060",
-    "name": "r3900 / 3900X /RTX2060",
+    "id": "ptt-tp-link-txu-plus-ax1800",
+    "name": "TP-Link TXU Plus AX1800",
     "brand": "其他",
     "category": "motherboard",
-    "price": 2060,
-    "action": "徵/台中",
+    "price": 1800,
+    "action": "賣/全國",
     "location": "皆可",
     "delivery": "",
     "source": "ptt",
     "sourceName": "PTT HardwareSale",
-    "author": "azons",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797690914.A.9D4.html",
-    "date": "12/19",
-    "lastSeen": "2026-12-22T22:03:09.053Z"
+    "author": "galeolow",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797986267.A.11F.html",
+    "date": "12/23",
+    "lastSeen": "2026-12-23T10:02:37.273Z"
+  },
+  {
+    "id": "ptt-bf-13600kf-mx500-rtx2070",
+    "name": "BF+13600kf mx500 RTX2070",
+    "brand": "其他",
+    "category": "motherboard",
+    "price": 2070,
+    "action": "賣/高雄",
+    "location": "皆可",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "az953344",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1798013708.A.0A5.html",
+    "date": "12/23",
+    "lastSeen": "2026-12-23T10:02:37.273Z"
   },
   {
     "id": "ptt-msi-rtx",
@@ -109,7 +93,7 @@
     "author": "Roy98081",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797756805.A.966.html",
     "date": "12/20",
-    "lastSeen": "2026-12-22T22:03:09.053Z"
+    "lastSeen": "2026-12-23T10:02:37.274Z"
   },
   {
     "id": "ptt-amd-pro-wquadro-m4000",
@@ -125,7 +109,7 @@
     "author": "mos2539",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797859372.A.F54.html",
     "date": "12/21",
-    "lastSeen": "2026-12-22T22:03:09.052Z"
+    "lastSeen": "2026-12-23T10:02:37.274Z"
   },
   {
     "id": "ptt-amd-r5700x-rtx-4060",
@@ -141,7 +125,7 @@
     "author": "vin555",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797821557.A.D3C.html",
     "date": "12/21",
-    "lastSeen": "2026-12-22T22:03:09.052Z"
+    "lastSeen": "2026-12-23T10:02:37.274Z"
   },
   {
     "id": "ptt-技嘉",
@@ -157,23 +141,7 @@
     "author": "Babebo",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797962725.A.A2E.html",
     "date": "12/23",
-    "lastSeen": "2026-12-22T22:03:09.052Z"
-  },
-  {
-    "id": "ptt-amd-ryzen-7600",
-    "name": "AMD Ryzen 7600",
-    "brand": "AMD",
-    "category": "cpu",
-    "price": 7600,
-    "action": "賣/雙北",
-    "location": "皆可",
-    "delivery": "",
-    "source": "ptt",
-    "sourceName": "PTT HardwareSale",
-    "author": "j740113",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797744474.A.C39.html",
-    "date": "12/20",
-    "lastSeen": "2026-12-22T22:03:09.053Z"
+    "lastSeen": "2026-12-23T10:02:37.273Z"
   },
   {
     "id": "ptt-ti-16gb-2tb-ssd-7700",
@@ -189,7 +157,7 @@
     "author": "fbifxxkma",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797838033.A.3AE.html",
     "date": "12/21",
-    "lastSeen": "2026-12-22T22:03:09.053Z"
+    "lastSeen": "2026-12-23T10:02:37.274Z"
   },
   {
     "id": "ptt-i-12500",
@@ -205,6 +173,22 @@
     "author": "j740113",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1797781813.A.3EC.html",
     "date": "12/20",
-    "lastSeen": "2026-12-22T22:03:09.053Z"
+    "lastSeen": "2026-12-23T10:02:37.274Z"
+  },
+  {
+    "id": "ptt-intel-代cpu-12400-12600",
+    "name": "INTEL 代CPU 12400~12600",
+    "brand": "其他",
+    "category": "cpu",
+    "price": 12600,
+    "action": "徵/台中",
+    "location": "皆可",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "QMO220",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1798008236.A.88E.html",
+    "date": "12/23",
+    "lastSeen": "2026-12-23T10:02:37.273Z"
   }
 ]
