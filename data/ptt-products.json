@@ -1,18 +1,34 @@
 [
   {
-    "id": "ptt-f-h510m-rx-6600",
-    "name": "F+H510m/RX 6600",
+    "id": "ptt-拜耳動力耳機mmx",
+    "name": "拜耳動力耳機MMX",
     "brand": "其他",
-    "category": "motherboard",
-    "price": 6600,
-    "action": "賣/新竹",
+    "category": "peripheral",
+    "price": 130,
+    "action": "賣/台北中壢",
     "location": "皆可",
     "delivery": "",
     "source": "ptt",
     "sourceName": "PTT HardwareSale",
-    "author": "kartd0087603",
-    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1798295712.A.870.html",
-    "date": "12/26",
-    "lastSeen": "2026-12-28T22:02:55.713Z"
+    "author": "v963610",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1798527380.A.57D.html",
+    "date": "12/29",
+    "lastSeen": "2026-12-29T10:02:19.600Z"
+  },
+  {
+    "id": "ptt-dell-optiplex-sff-i7-2600",
+    "name": "Dell OptiPlex SFF i7-2600",
+    "brand": "Dell",
+    "category": "cpu",
+    "price": 2600,
+    "action": "賣/台北",
+    "location": "面交",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "jason700209",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1798517927.A.F16.html",
+    "date": "12/29",
+    "lastSeen": "2026-12-29T10:02:19.600Z"
   }
 ]
