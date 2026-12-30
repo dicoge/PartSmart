@@ -13,7 +13,23 @@
     "author": "v963610",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1798527380.A.57D.html",
     "date": "12/29",
-    "lastSeen": "2026-12-30T10:02:36.223Z"
+    "lastSeen": "2026-12-30T23:30:11.370Z"
+  },
+  {
+    "id": "ptt-準系統-小主機-h-m600",
+    "name": "準系統 小主機 H M600",
+    "brand": "其他",
+    "category": "other",
+    "price": 600,
+    "action": "賣/高雄",
+    "location": "皆可",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "SkLc",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1798634677.A.724.html",
+    "date": "12/30",
+    "lastSeen": "2026-12-30T23:30:11.369Z"
   },
   {
     "id": "ptt-dell-optiplex-sff-i7-2600",
@@ -29,7 +45,39 @@
     "author": "jason700209",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1798517927.A.F16.html",
     "date": "12/29",
-    "lastSeen": "2026-12-30T10:02:36.223Z"
+    "lastSeen": "2026-12-30T23:30:11.370Z"
+  },
+  {
+    "id": "ptt-rtxti-rtx3070",
+    "name": "RTXTi RTX3070",
+    "brand": "其他",
+    "category": "motherboard",
+    "price": 3070,
+    "action": "徵/高雄",
+    "location": "面交",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "ASHYSK",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1798641134.A.D89.html",
+    "date": "12/30",
+    "lastSeen": "2026-12-30T23:30:11.370Z"
+  },
+  {
+    "id": "ptt-華碩dual-技嘉vision-3070",
+    "name": "華碩DUAL /技嘉VISION 3070",
+    "brand": "華碩",
+    "category": "other",
+    "price": 3070,
+    "action": "賣/桃園",
+    "location": "皆可",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "allen82528",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1798648529.A.BC4.html",
+    "date": "12/31",
+    "lastSeen": "2026-12-30T23:30:11.370Z"
   },
   {
     "id": "ptt-amitx半套-rtx3090",
@@ -45,7 +93,23 @@
     "author": "liang1123",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1798545920.A.0A4.html",
     "date": "12/29",
-    "lastSeen": "2026-12-30T10:02:36.223Z"
+    "lastSeen": "2026-12-30T23:30:11.370Z"
+  },
+  {
+    "id": "ptt-美光-金士頓ddr32gbx2-3200",
+    "name": "美光/金士頓DDR32GBx2 3200",
+    "brand": "美光",
+    "category": "other",
+    "price": 3200,
+    "action": "徵/全國",
+    "location": "皆可",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "RexMelon",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1798635363.A.38A.html",
+    "date": "12/30",
+    "lastSeen": "2026-12-30T23:30:11.370Z"
   },
   {
     "id": "ptt-ddr16g-8g-2400-2666-3200",
@@ -61,7 +125,7 @@
     "author": "WestDoor0204",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1798598255.A.984.html",
     "date": "12/30",
-    "lastSeen": "2026-12-30T10:02:36.222Z"
+    "lastSeen": "2026-12-30T23:30:11.370Z"
   },
   {
     "id": "ptt-tis-4080",
@@ -77,6 +141,22 @@
     "author": "k745058",
     "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1798588686.A.53B.html",
     "date": "12/30",
-    "lastSeen": "2026-12-30T10:02:36.222Z"
+    "lastSeen": "2026-12-30T23:30:11.370Z"
+  },
+  {
+    "id": "ptt-x-x870-z790d4-水冷-14400",
+    "name": "x+X870/Z790D4+水冷/14400",
+    "brand": "其他",
+    "category": "motherboard",
+    "price": 14400,
+    "action": "賣/全國",
+    "location": "賣貨",
+    "delivery": "",
+    "source": "ptt",
+    "sourceName": "PTT HardwareSale",
+    "author": "miso0816",
+    "url": "https://www.ptt.cc/bbs/HardwareSale/bbs/HardwareSale/M.1798641390.A.A96.html",
+    "date": "12/30",
+    "lastSeen": "2026-12-30T23:30:11.370Z"
   }
 ]
